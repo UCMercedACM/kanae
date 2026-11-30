@@ -5,9 +5,9 @@ dependencies:
     version: v1.21.3
   - name: cilium
     repository: https://helm.cilium.io
-    version: 1.20.4
+    version: 1.20.5
   - name: gateway-helm
     repository: oci://docker.io/envoyproxy
-    version: 1.9.3
-digest: sha256:61d1d4f92cb32b9b8241371f1f9900417adc676360637b6f45dd48fe13c23cfe
-generated: "2026-10-27T06:15:54.731445392Z"
+    version: 1.10.0
+digest: sha256:917100eac72f66c67289561e0161dfd759a1d0598e180c6f2d319bf62e32dd80
+generated: "2026-11-30T02:54:20.953552658Z"
