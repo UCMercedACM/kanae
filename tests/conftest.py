@@ -457,7 +457,7 @@ async def build_fastapi_app(
             # There is no point of connection to PostgreSQL
             # As we are running this on the function scope, and are sending tons of redis connections
             app = FastAPI()
-            app.limiter = limiter  # ty: ignore[unresolved-attribute]
+            app.limiter = limiter  # ty: ignore[missing-attribute]
             app.state.loop = asyncio.get_event_loop()
             app.add_exception_handler(RateLimitExceeded, exception_handler)
             app.add_middleware(middleware)
