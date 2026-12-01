@@ -481,51 +481,51 @@ url = "https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Windows_amd
 url_api = "https://api.github.com/repos/derailed/k9s/releases/assets/440224317"
 
 [[tools.kapp]]
-version = "0.66.1"
+version = "0.66.2"
 backend = "aqua:carvel-dev/kapp"
-specifiers = ["0.66.1"]
+specifiers = ["0.66.2"]
 
 [tools.kapp."platforms.linux-arm64"]
-checksum = "sha256:d64989caa229a3427376de44bf2e739e4631a21f69d2968758d01c903c004fe0"
+checksum = "sha256:3c2fc725afee527a0e38b4da55e41bdddf608d27a1ee830c29ba566132366fcb"
 checksum_source = "mise-versions"
-url = "https://github.com/carvel-dev/kapp/releases/download/v0.66.1/kapp-linux-arm64"
-url_api = "https://api.github.com/repos/carvel-dev/kapp/releases/assets/636767410"
+url = "https://github.com/carvel-dev/kapp/releases/download/v0.66.2/kapp-linux-arm64"
+url_api = "https://api.github.com/repos/carvel-dev/kapp/releases/assets/739341316"
 
 [tools.kapp."platforms.linux-arm64-musl"]
-checksum = "sha256:d64989caa229a3427376de44bf2e739e4631a21f69d2968758d01c903c004fe0"
+checksum = "sha256:3c2fc725afee527a0e38b4da55e41bdddf608d27a1ee830c29ba566132366fcb"
 checksum_source = "mise-versions"
-url = "https://github.com/carvel-dev/kapp/releases/download/v0.66.1/kapp-linux-arm64"
-url_api = "https://api.github.com/repos/carvel-dev/kapp/releases/assets/636767410"
+url = "https://github.com/carvel-dev/kapp/releases/download/v0.66.2/kapp-linux-arm64"
+url_api = "https://api.github.com/repos/carvel-dev/kapp/releases/assets/739341316"
 
 [tools.kapp."platforms.linux-x64"]
-checksum = "sha256:af3a5051fdaacc477528f288a45516811bcc8b35c67ba68c04c95a7543daba2e"
+checksum = "sha256:48122dc249e48f8c92e2b3613fb4672950aaef2570248655fbede4c4d57b08a3"
 checksum_source = "mise-versions"
-url = "https://github.com/carvel-dev/kapp/releases/download/v0.66.1/kapp-linux-amd64"
-url_api = "https://api.github.com/repos/carvel-dev/kapp/releases/assets/636767414"
+url = "https://github.com/carvel-dev/kapp/releases/download/v0.66.2/kapp-linux-amd64"
+url_api = "https://api.github.com/repos/carvel-dev/kapp/releases/assets/739341309"
 
 [tools.kapp."platforms.linux-x64-musl"]
-checksum = "sha256:af3a5051fdaacc477528f288a45516811bcc8b35c67ba68c04c95a7543daba2e"
+checksum = "sha256:48122dc249e48f8c92e2b3613fb4672950aaef2570248655fbede4c4d57b08a3"
 checksum_source = "mise-versions"
-url = "https://github.com/carvel-dev/kapp/releases/download/v0.66.1/kapp-linux-amd64"
-url_api = "https://api.github.com/repos/carvel-dev/kapp/releases/assets/636767414"
+url = "https://github.com/carvel-dev/kapp/releases/download/v0.66.2/kapp-linux-amd64"
+url_api = "https://api.github.com/repos/carvel-dev/kapp/releases/assets/739341309"
 
 [tools.kapp."platforms.macos-arm64"]
-checksum = "sha256:42a508769f0c3d2bef48c5d82028d5ad41632fdea10bafb348a16d12ca23c613"
+checksum = "sha256:80fedd817c6df60253ba73b1f3d15a87daba5d401113cd74b2332899036a5a93"
 checksum_source = "mise-versions"
-url = "https://github.com/carvel-dev/kapp/releases/download/v0.66.1/kapp-darwin-arm64"
-url_api = "https://api.github.com/repos/carvel-dev/kapp/releases/assets/636767412"
+url = "https://github.com/carvel-dev/kapp/releases/download/v0.66.2/kapp-darwin-arm64"
+url_api = "https://api.github.com/repos/carvel-dev/kapp/releases/assets/739341465"
 
 [tools.kapp."platforms.macos-x64"]
-checksum = "sha256:07d8bca1556e0cb3355a82f11a4a1aadfd676795ee407b30f4c99d3d0594e963"
+checksum = "sha256:e93b89fbd1a15495725119bb4a0fd70b98efaa206532f9c8398ad4ad7a05c8aa"
 checksum_source = "mise-versions"
-url = "https://github.com/carvel-dev/kapp/releases/download/v0.66.1/kapp-darwin-amd64"
-url_api = "https://api.github.com/repos/carvel-dev/kapp/releases/assets/636767570"
+url = "https://github.com/carvel-dev/kapp/releases/download/v0.66.2/kapp-darwin-amd64"
+url_api = "https://api.github.com/repos/carvel-dev/kapp/releases/assets/739341313"
 
 [tools.kapp."platforms.windows-x64"]
-checksum = "sha256:c7d7f99ed4691996a73e08fd803bd4626ca3d1bb6623fe4971e9964aa75ae4c9"
+checksum = "sha256:13e430858479a68bee76bae1edc1049431b2ef200f20a8917bd62173d0875608"
 checksum_source = "mise-versions"
-url = "https://github.com/carvel-dev/kapp/releases/download/v0.66.1/kapp-windows-amd64.exe"
-url_api = "https://api.github.com/repos/carvel-dev/kapp/releases/assets/636767411"
+url = "https://github.com/carvel-dev/kapp/releases/download/v0.66.2/kapp-windows-amd64.exe"
+url_api = "https://api.github.com/repos/carvel-dev/kapp/releases/assets/739341317"
 
 [[tools.kube-linter]]
 version = "0.8.3"
