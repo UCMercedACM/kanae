@@ -50,7 +50,7 @@ deploy() {
 	rm -rf "$BATS_FILE_TMPDIR/render"
 	mkdir "$BATS_FILE_TMPDIR/render"
 	helm template kanae "$CHART" --namespace "$NAMESPACE" --values "$VALUES" \
-		| yq --no-doc "select($1)" -s "\"$BATS_FILE_TMPDIR/render/\(.kind | downcase)-\(.metadata.name).yml\""
+		| yq --no-doc --security-allow-write-any-path "select($1)" -s "\"$BATS_FILE_TMPDIR/render/\(.kind | downcase)-\(.metadata.name).yml\""
 	kapp deploy --yes -a kanae-local -n "$NAMESPACE" -f "$BATS_FILE_TMPDIR/render" \
 		-f <(helm template kanae "$CHART" --namespace "$NAMESPACE" --values "$VALUES" \
 			--values "$BATS_FILE_TMPDIR/secrets.yml" --set renderSecrets=true --show-only templates/secrets.yml) \

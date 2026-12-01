@@ -1,4 +1,4 @@
-FROM ghcr.io/borgmatic-collective/borgmatic:2.1.10
+FROM ghcr.io/borgmatic-collective/borgmatic:2.2.1
 
 RUN apk add --no-cache openssh-server \
 	&& chmod 755 /usr /usr/local /usr/local/bin /etc \
