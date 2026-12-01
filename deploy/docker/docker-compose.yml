@@ -97,7 +97,7 @@ services:
 
   migrate:
     container_name: kanae_migrate
-    image: arigaio/atlas:latest@sha256:e711b32cff9351538db502c2c0c83c8c6f86d341ef7d3c77757f5ab85a923170
+    image: arigaio/atlas:latest@sha256:42dbff58a72466b1f75694ae3b6034d2febd5338693aadb9a1fd7f0b24b2bf5a
     command: >
       schema apply
       --auto-approve
