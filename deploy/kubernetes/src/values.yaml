@@ -39,14 +39,14 @@ gateway:
 postgres:
   image:
     repository: postgres
-    tag: "18@sha256:3a4264520e121176619f54ff867d12774bc81e95e7b84db58d63bccdb6144b81"
+    tag: "18@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328"
   storageClass: kanae-retain
   storage: 10Gi
 
 valkey:
   image:
     repository: valkey/valkey
-    tag: "9-alpine@sha256:bf09d58e96d6b4524a15396b65b242bbe18beebbcc15a04d8ee75ddac62fae0b"
+    tag: "9-alpine@sha256:3ad5a213cb1bc2fd4a113c89b6248a88655a6bf1dda69519d04e03cd3e3d2742"
   maxmemory: 128mb
 
 ory:
@@ -67,14 +67,14 @@ migrate:
   atlas:
     image:
       repository: arigaio/atlas
-      tag: "1.3.6-distroless@sha256:c7a07e78f968ea33e68f9912ea3337ab9d34ee0d21a2228e19c46163f2c1c4e0"
+      tag: "1.4.2-distroless@sha256:aa383b5e7bc6f0bbdae936aa80bdeb45de12e6cb9645901de05a867ae0ca2900"
 
 backup:
   borgmatic:
     schedule: "47 10 * * *"
     image:
       repository: ghcr.io/borgmatic-collective/borgmatic
-      tag: "2.1.10@sha256:25a97d84a2371c385c0031a02b64f7167de85631a85b84ef46dc01a80010d19e"
+      tag: "2.2.1@sha256:bb71add79eec5e9b0c7e69311b78429ff308d647da75372b70a9c1f3180845ce"
 
 # We do not render any secrets as we would be commiting secrets
 # Rendering the secrets is the last step, and we pipe in our decrypted
