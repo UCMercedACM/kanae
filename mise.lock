@@ -119,50 +119,50 @@ url = "https://github.com/bats-core/bats-core/archive/refs/tags/v1.14.0.tar.gz"
 url_api = "https://api.github.com/repos/bats-core/bats-core/tarball/refs/tags/v1.14.0"
 
 [[tools.dprint]]
-version = "0.66.2"
+version = "0.67.1"
 backend = "aqua:dprint/dprint"
-specifiers = ["0.66.2"]
+specifiers = ["0.67.1"]
 
 [tools.dprint."platforms.linux-arm64"]
-checksum = "sha256:72a5d3852aec6b0017f0cc67b10f397d104f312274dc26783bca501df77fb185"
-url = "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-aarch64-unknown-linux-gnu.zip"
-url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/842908220"
+checksum = "sha256:dc0552cdc704d35a2e107ea6fcc4be29204f591186ac23db0b9c24c7c6e8addd"
+url = "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-unknown-linux-gnu.zip"
+url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/872117670"
 provenance = "github-attestations"
 
 [tools.dprint."platforms.linux-arm64-musl"]
-checksum = "sha256:3c03ae80c6bc8a9da576af3b86435faa7aef952b165ef4b7c5808772470d3816"
-url = "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-aarch64-unknown-linux-musl.zip"
-url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/842908211"
+checksum = "sha256:5a6e9839d32578c2e723d847408343ca887c6c9795c7421b39384f9fe239112c"
+url = "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-unknown-linux-musl.zip"
+url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/872117662"
 provenance = "github-attestations"
 
 [tools.dprint."platforms.linux-x64"]
-checksum = "sha256:3d2156e7b1efb45405257d55913d5ab640179673b9b10a4cd08dfea0c9f576d1"
-url = "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-x86_64-unknown-linux-gnu.zip"
-url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/842908210"
+checksum = "sha256:86871d5d944a9bd8d8827226ccf9620aa02c8e8165f98c1e6199a301ebb6e44b"
+url = "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-unknown-linux-gnu.zip"
+url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/872117657"
 provenance = "github-attestations"
 
 [tools.dprint."platforms.linux-x64-musl"]
-checksum = "sha256:31df5d6a369c478582ca83b4a64fb3eb9bb592a5c2fd8416969c3c5eb55137e3"
-url = "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-x86_64-unknown-linux-musl.zip"
-url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/842908213"
+checksum = "sha256:a93bcc0748dbcbed274d123bbbee415247e06a118157963e54e069588ca8bbb0"
+url = "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-unknown-linux-musl.zip"
+url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/872117673"
 provenance = "github-attestations"
 
 [tools.dprint."platforms.macos-arm64"]
-checksum = "sha256:40207235e18a3f23eb11a4c2b213d9febc0ee24aeefc5cea1363ff488e264a25"
-url = "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-aarch64-apple-darwin.zip"
-url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/842908224"
+checksum = "sha256:49ff75bcaf8060fe291b9b10cb96ccf1e1aacaaf91e3a6c532a37620b0ef3dba"
+url = "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-apple-darwin.zip"
+url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/872117663"
 provenance = "github-attestations"
 
 [tools.dprint."platforms.macos-x64"]
-checksum = "sha256:e5da382d1aaa0485ef98aa8c12abe01fb83427b6db38d6a49e09d0fe9c7292a9"
-url = "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-x86_64-apple-darwin.zip"
-url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/842908227"
+checksum = "sha256:21e7ff13f76fd3655713705a5dbfd188b9bc45f998a274093c4f38e774c7e1b7"
+url = "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-apple-darwin.zip"
+url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/872117659"
 provenance = "github-attestations"
 
 [tools.dprint."platforms.windows-x64"]
-checksum = "sha256:0af2c2f3abd140902a2c901377d1316956f94e59d4ba5f080e6209626aa05ba5"
-url = "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/842908209"
+checksum = "sha256:4445c286bcd014c72f2798f0a2390063caa6fbb78f49d7e54fa74b8c6f296073"
+url = "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/872117677"
 provenance = "github-attestations"
 
 [[tools."github:kubescape/kubescape"]]
@@ -293,49 +293,49 @@ checksum = "sha256:b2cba65f8ec3de4f35ce499a1ea09774568cf8bca1b61569ef52bc67c5b8f
 url = "https://get.helm.sh/helm-v4.3.3-windows-amd64.tar.gz"
 
 [[tools.helmfile]]
-version = "1.8.7"
+version = "1.9.0"
 backend = "packslip:github.com/helmfile/helmfile"
-specifiers = ["1.8.7"]
+specifiers = ["1.9.0"]
 
 [tools.helmfile."platforms.linux-arm64"]
-checksum = "sha256:fe86044ea1499d1b2b4650ec73f8929371db162897c04b37263b3000e645bdd9"
-url = "https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_linux_arm64.tar.gz"
+checksum = "sha256:4cc00f45bfab617804d442c157e9c1cf302ec762508316d2108e501717390aec"
+url = "https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_linux_arm64.tar.gz"
 signer = "sigstore-oidc:https://github.com/helmfile/helmfile/.github/workflows/releaser.yaml"
 repository_ids = { repository = "474521466" }
 
 [tools.helmfile."platforms.linux-arm64-musl"]
-checksum = "sha256:fe86044ea1499d1b2b4650ec73f8929371db162897c04b37263b3000e645bdd9"
-url = "https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_linux_arm64.tar.gz"
+checksum = "sha256:4cc00f45bfab617804d442c157e9c1cf302ec762508316d2108e501717390aec"
+url = "https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_linux_arm64.tar.gz"
 signer = "sigstore-oidc:https://github.com/helmfile/helmfile/.github/workflows/releaser.yaml"
 repository_ids = { repository = "474521466" }
 
 [tools.helmfile."platforms.linux-x64"]
-checksum = "sha256:33ce9d7507fb631a59361fb78878e48050932326f26b8a1e3946d774b6623bc2"
-url = "https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_linux_amd64.tar.gz"
+checksum = "sha256:8508bb7791ec5e934810f41f5d4919677819723499153245d182294c103ba563"
+url = "https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_linux_amd64.tar.gz"
 signer = "sigstore-oidc:https://github.com/helmfile/helmfile/.github/workflows/releaser.yaml"
 repository_ids = { repository = "474521466" }
 
 [tools.helmfile."platforms.linux-x64-musl"]
-checksum = "sha256:33ce9d7507fb631a59361fb78878e48050932326f26b8a1e3946d774b6623bc2"
-url = "https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_linux_amd64.tar.gz"
+checksum = "sha256:8508bb7791ec5e934810f41f5d4919677819723499153245d182294c103ba563"
+url = "https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_linux_amd64.tar.gz"
 signer = "sigstore-oidc:https://github.com/helmfile/helmfile/.github/workflows/releaser.yaml"
 repository_ids = { repository = "474521466" }
 
 [tools.helmfile."platforms.macos-arm64"]
-checksum = "sha256:221b3a8b169514e75510f378d1658571dec4f1e3742baadbb8e3661f8f19399e"
-url = "https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_darwin_arm64.tar.gz"
+checksum = "sha256:eee45bd3013589dbb2fcff023644e95e9337c16cab5677ab506838a5444cec69"
+url = "https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_darwin_arm64.tar.gz"
 signer = "sigstore-oidc:https://github.com/helmfile/helmfile/.github/workflows/releaser.yaml"
 repository_ids = { repository = "474521466" }
 
 [tools.helmfile."platforms.macos-x64"]
-checksum = "sha256:11a5be75c8be7dc0d36e41a6b4f6bd2aa97ff899459f9b74888284abf689cd97"
-url = "https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_darwin_amd64.tar.gz"
+checksum = "sha256:fed2015b33ad877f6486f5fd1d060767605cffaa9026c13bbcdabc9f223d70d0"
+url = "https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_darwin_amd64.tar.gz"
 signer = "sigstore-oidc:https://github.com/helmfile/helmfile/.github/workflows/releaser.yaml"
 repository_ids = { repository = "474521466" }
 
 [tools.helmfile."platforms.windows-x64"]
-checksum = "sha256:d828af1d5ab46a34a2d7712837584d1032e53022fdda8acd99a86b43761a2f0a"
-url = "https://github.com/helmfile/helmfile/releases/download/v1.8.7/helmfile_1.8.7_windows_amd64.tar.gz"
+checksum = "sha256:433ea893f7f15a7a773b42d4c59e213fecc72ce8e422621b6a995a7a960f354d"
+url = "https://github.com/helmfile/helmfile/releases/download/v1.9.0/helmfile_1.9.0_windows_amd64.tar.gz"
 signer = "sigstore-oidc:https://github.com/helmfile/helmfile/.github/workflows/releaser.yaml"
 repository_ids = { repository = "474521466" }
 
@@ -622,37 +622,37 @@ url = "https://github.com/yannh/kubeconform/releases/download/v0.8.0/kubeconform
 url_api = "https://api.github.com/repos/yannh/kubeconform/releases/assets/438612665"
 
 [[tools.kubectl]]
-version = "1.37.3"
+version = "1.37.4"
 backend = "aqua:kubernetes/kubernetes/kubectl"
-specifiers = ["1.37.3"]
+specifiers = ["1.37.4"]
 
 [tools.kubectl."platforms.linux-arm64"]
-checksum = "sha256:da160b41491cc5c5e575d78bb665810fb900f70fad666d834094b24ec56d304f"
-url = "https://dl.k8s.io/v1.37.3/bin/linux/arm64/kubectl"
+checksum = "sha256:266da77a984d697e61062c7e37ddfee81b95804913ea7e564a9188a04784d871"
+url = "https://dl.k8s.io/v1.37.4/bin/linux/arm64/kubectl"
 
 [tools.kubectl."platforms.linux-arm64-musl"]
-checksum = "sha256:da160b41491cc5c5e575d78bb665810fb900f70fad666d834094b24ec56d304f"
-url = "https://dl.k8s.io/v1.37.3/bin/linux/arm64/kubectl"
+checksum = "sha256:266da77a984d697e61062c7e37ddfee81b95804913ea7e564a9188a04784d871"
+url = "https://dl.k8s.io/v1.37.4/bin/linux/arm64/kubectl"
 
 [tools.kubectl."platforms.linux-x64"]
-checksum = "sha256:9a1b55af2795b25dd288dbef62387db9b5530087ab918d28c6ad067f2e3cb07c"
-url = "https://dl.k8s.io/v1.37.3/bin/linux/amd64/kubectl"
+checksum = "sha256:dbb78632a3ce9f64c5dbe98bf4200d3063ef67f806745cdf95caf0e1497f4ca8"
+url = "https://dl.k8s.io/v1.37.4/bin/linux/amd64/kubectl"
 
 [tools.kubectl."platforms.linux-x64-musl"]
-checksum = "sha256:9a1b55af2795b25dd288dbef62387db9b5530087ab918d28c6ad067f2e3cb07c"
-url = "https://dl.k8s.io/v1.37.3/bin/linux/amd64/kubectl"
+checksum = "sha256:dbb78632a3ce9f64c5dbe98bf4200d3063ef67f806745cdf95caf0e1497f4ca8"
+url = "https://dl.k8s.io/v1.37.4/bin/linux/amd64/kubectl"
 
 [tools.kubectl."platforms.macos-arm64"]
-checksum = "sha256:7ac1234e7731e902e5ab2153e2ed29bbe7abddd7b0be5ffd94afb7df47da8f27"
-url = "https://dl.k8s.io/v1.37.3/bin/darwin/arm64/kubectl"
+checksum = "sha256:8d1fa50cc2f7d4bce004a0fd91c3e4d25cb4f8af4ba72c0ca2f6087c594b4e70"
+url = "https://dl.k8s.io/v1.37.4/bin/darwin/arm64/kubectl"
 
 [tools.kubectl."platforms.macos-x64"]
-checksum = "sha256:82db1bc2b466e9f46ed36d609d8c10523a425664e6e648a666df252b9502fe9e"
-url = "https://dl.k8s.io/v1.37.3/bin/darwin/amd64/kubectl"
+checksum = "sha256:c05ca5243893c412800aae8f5fbec76408775bc4df5bff20c0d174cc8a51f410"
+url = "https://dl.k8s.io/v1.37.4/bin/darwin/amd64/kubectl"
 
 [tools.kubectl."platforms.windows-x64"]
-checksum = "sha256:98ee2ce86421b2e2ff24b4d3c081883487694371b8ca2e40e125f413677a5337"
-url = "https://dl.k8s.io/v1.37.3/bin/windows/amd64/kubectl.exe"
+checksum = "sha256:f167b827e2592ab050128d6d73c6d369fad6e6092b89c27ef1c48b923688acee"
+url = "https://dl.k8s.io/v1.37.4/bin/windows/amd64/kubectl.exe"
 
 [[tools.shellcheck]]
 version = "0.12.0"
@@ -796,95 +796,95 @@ url_api = "https://api.github.com/repos/getsops/sops/releases/assets/486808200"
 provenance = "cosign"
 
 [[tools.uv]]
-version = "0.13.13"
+version = "0.13.15"
 backend = "aqua:astral-sh/uv"
-specifiers = ["0.13.13"]
+specifiers = ["0.13.15"]
 
 [tools.uv."platforms.linux-arm64"]
-checksum = "sha256:0fde2c32458c8679c6abfd391a99a3c313527d777859ac2331aa9882bff0aa9e"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/832743801"
+checksum = "sha256:9c7ffc5ef480251577f6388ef1c09b5d717a61df5b23bdbd03ebf63ee9102767"
+url = "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/869648134"
 provenance = "github-attestations"
 
 [tools.uv."platforms.linux-arm64-musl"]
-checksum = "sha256:f6eab0649a3544e687ef5ecacac27130054fbbb53251f9bc97302bd10cd95fbe"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-aarch64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/832743832"
+checksum = "sha256:eab6756903bfbaf27015064efa62cf673666824af90cae099f5ba309005fd133"
+url = "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/869648154"
 provenance = "github-attestations"
 
 [tools.uv."platforms.linux-x64"]
-checksum = "sha256:f5721ccf97321af0b405ca7d615a830a332848e3dfb293bcd93e95c829ab37a9"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/832744071"
+checksum = "sha256:0bfe1e1319fcf977189b2cae1e39de6525f9412714a580b5c6d209d03e7dceab"
+url = "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/869648597"
 provenance = "github-attestations"
 
 [tools.uv."platforms.linux-x64-musl"]
-checksum = "sha256:926d1122d4033fc7ff0d710d65430d98fdb2fad1fd527ee7fb78ad244910a271"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-unknown-linux-musl.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/832744094"
+checksum = "sha256:9312d81a64fc84137f4dadcd7159dbe5d646abb5d1d409a7f3c5a3ba2f6eed3b"
+url = "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-unknown-linux-musl.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/869648617"
 provenance = "github-attestations"
 
 [tools.uv."platforms.macos-arm64"]
-checksum = "sha256:9e859ab62a9ad9a37ad8f33bb6982fd1529f1d6cd166355b77eb30fec703a5e5"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/832743768"
+checksum = "sha256:fd5de59c5e2bb987ee79ecfc4176973a0ad0befa8a8833e2dbf09a17678a6c21"
+url = "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/869648064"
 provenance = "github-attestations"
 
 [tools.uv."platforms.macos-x64"]
-checksum = "sha256:3d03adbdd9f943190a6cc21042396d084f5389a2f2fdeea947616ed8f39d90f5"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/832744032"
+checksum = "sha256:75e3ab5a3697d6dcc63c1a164d22e1737b7f3d14f81ee0a139eae6727f95def5"
+url = "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/869648527"
 provenance = "github-attestations"
 
 [tools.uv."platforms.windows-x64"]
-checksum = "sha256:b656d0fee47bfac6d2656743c74131b248aaadcfa7359fa0b0c05b07d8ed576a"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-pc-windows-msvc.zip"
-url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/832744048"
+checksum = "sha256:acd56d3aa1f34368c52f7f5d3230abdf3e17f43247c396c0096821f5219b5c6c"
+url = "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-pc-windows-msvc.zip"
+url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/869648563"
 provenance = "github-attestations"
 
 [[tools.yq]]
-version = "4.54.3"
+version = "4.55.1"
 backend = "aqua:mikefarah/yq"
-specifiers = ["4.54.3"]
+specifiers = ["4.55.1"]
 
 [tools.yq."platforms.linux-arm64"]
-checksum = "sha256:89f69310b61b68d1245065a1241d1fc843f7a36cd6103ffd77ad987613bd1b67"
-url = "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_arm64"
-url_api = "https://api.github.com/repos/mikefarah/yq/releases/assets/726219924"
+checksum = "sha256:69d0349df0e6b6bcedc7261d4672c09169505fbbbce277e4a20dcec8ee7580e9"
+url = "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_arm64"
+url_api = "https://api.github.com/repos/mikefarah/yq/releases/assets/872912767"
 provenance = "cosign"
 
 [tools.yq."platforms.linux-arm64-musl"]
-checksum = "sha256:89f69310b61b68d1245065a1241d1fc843f7a36cd6103ffd77ad987613bd1b67"
-url = "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_arm64"
-url_api = "https://api.github.com/repos/mikefarah/yq/releases/assets/726219924"
+checksum = "sha256:69d0349df0e6b6bcedc7261d4672c09169505fbbbce277e4a20dcec8ee7580e9"
+url = "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_arm64"
+url_api = "https://api.github.com/repos/mikefarah/yq/releases/assets/872912767"
 provenance = "cosign"
 
 [tools.yq."platforms.linux-x64"]
-checksum = "sha256:129534601871538efe0ba4c5e62a34fb1d5f469bcb975c4fddeb467d82974973"
-url = "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_amd64"
-url_api = "https://api.github.com/repos/mikefarah/yq/releases/assets/726219936"
+checksum = "sha256:6e92be74575f4a03255b0aff9f7fcba37071a26c955387d4f62ca21ed4e190e9"
+url = "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_amd64"
+url_api = "https://api.github.com/repos/mikefarah/yq/releases/assets/872912761"
 provenance = "cosign"
 
 [tools.yq."platforms.linux-x64-musl"]
-checksum = "sha256:129534601871538efe0ba4c5e62a34fb1d5f469bcb975c4fddeb467d82974973"
-url = "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_linux_amd64"
-url_api = "https://api.github.com/repos/mikefarah/yq/releases/assets/726219936"
+checksum = "sha256:6e92be74575f4a03255b0aff9f7fcba37071a26c955387d4f62ca21ed4e190e9"
+url = "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_linux_amd64"
+url_api = "https://api.github.com/repos/mikefarah/yq/releases/assets/872912761"
 provenance = "cosign"
 
 [tools.yq."platforms.macos-arm64"]
-checksum = "sha256:a2aebb93b5bdcb61bb76f630e42a0ef6a3ee10842a6516cd7b9e4080786ec593"
-url = "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_darwin_arm64"
-url_api = "https://api.github.com/repos/mikefarah/yq/releases/assets/726219940"
+checksum = "sha256:62907c8dd0e5b1679716271c7f9b1e21f09678f0a2d3b02cbad27d86b3189c13"
+url = "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_darwin_arm64"
+url_api = "https://api.github.com/repos/mikefarah/yq/releases/assets/872912765"
 provenance = "cosign"
 
 [tools.yq."platforms.macos-x64"]
-checksum = "sha256:96d5105ffd693d6845c54fbd825b2d1bbdb8619e0a2ce6af95e5654e841e0984"
-url = "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_darwin_amd64"
-url_api = "https://api.github.com/repos/mikefarah/yq/releases/assets/726219934"
+checksum = "sha256:112156510d0b78a31ed1a6dc7277bf6c7e7b8914a5792e6df3864614e2947a4d"
+url = "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_darwin_amd64"
+url_api = "https://api.github.com/repos/mikefarah/yq/releases/assets/872912780"
 provenance = "cosign"
 
 [tools.yq."platforms.windows-x64"]
-checksum = "sha256:066ea0a09a282e47588ec1e1867280ff5ede458f7183617a2d99012e4e34f18a"
-url = "https://github.com/mikefarah/yq/releases/download/v4.54.3/yq_windows_amd64.exe"
-url_api = "https://api.github.com/repos/mikefarah/yq/releases/assets/726219881"
+checksum = "sha256:a9d709afb70d6ac5dc1a4e710560158c856b62041ca2759aa7fdb2b1f8929878"
+url = "https://github.com/mikefarah/yq/releases/download/v4.55.1/yq_windows_amd64.exe"
+url_api = "https://api.github.com/repos/mikefarah/yq/releases/assets/872912728"
 provenance = "cosign"
