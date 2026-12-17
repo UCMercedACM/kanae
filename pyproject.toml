@@ -20,9 +20,9 @@ dependencies = [
   "pybase62~=1.0.0",
   "python-dateutil==2.9.0.post0",
   "pyvips[binary]~=3.2.0",
-  "pyyaml==6.0.4",
+  "pyyaml==6.0.5",
   "uvloop~=0.24.0; sys_platform != 'win32'",
-  "valkey-glide==2.7.0rc2",
+  "valkey-glide==2.7.0",
   "winloop~=0.8.0; sys_platform == 'win32'",
 ]
 
@@ -35,12 +35,12 @@ dev = [
 lint = [
   "yamllint~=1.38.0",
   "ruff~=0.17.0",
-  "ty==1.4.0",
+  "ty==1.5.0",
   { include-group = "types" },
 ]
 types = [
   "types-aiobotocore[s3]~=3.10.0",
-  "types-boto3[s3]~=1.44.3",
+  "types-boto3[s3]~=1.45.2",
 ]
 test = [
   "asgi-lifespan~=2.1.0",
@@ -49,7 +49,7 @@ test = [
   "pytest~=9.2.0",
   "pytest-asyncio~=1.5.0",
   "testcontainers~=4.15.0",
-  "hypothesis~=6.173.2",
+  "hypothesis~=6.177.1",
   "schemathesis~=4.36.0",
 ]
 
