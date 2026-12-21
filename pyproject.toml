@@ -40,7 +40,7 @@ lint = [
 ]
 types = [
   "types-aiobotocore[s3]~=3.10.0",
-  "types-boto3[s3]~=1.45.5",
+  "types-boto3[s3]==1.44.23",
 ]
 test = [
   "asgi-lifespan~=2.1.0",
