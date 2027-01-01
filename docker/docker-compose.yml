@@ -7,7 +7,7 @@ include:
 services:
   kanae:
     container_name: kanae
-    image: ghcr.io/ucmercedacm/kanae:edge@sha256:c4d843464b35f6f131b63bb35d6cdcdc013ef9f24580dc19591ca851e8f4b241
+    image: ghcr.io/ucmercedacm/kanae:edge@sha256:974f3cab7bed46b96cb5c672ccb111137be00bfb8830a5ee5fc44103f7b9b2f4
     environment:
       GRANIAN_WORKERS: ${KANAE_WORKERS:-1}
     volumes:
@@ -149,7 +149,7 @@ services:
 
   migrate:
     container_name: kanae_migrate
-    image: arigaio/atlas:latest@sha256:c75cd3252b294c2cfb3956a545fc477f8ee50afa3574fa2ec8d9444a7be5490a
+    image: arigaio/atlas:latest@sha256:07015d104706869866151b46cc92209ca235b616728a37097211f6d3c0823416
     command: >
       schema apply
       --auto-approve
