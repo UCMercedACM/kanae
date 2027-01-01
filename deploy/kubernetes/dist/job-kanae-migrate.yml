@@ -47,7 +47,7 @@ spec:
           type: container_t
       containers:
         - name: atlas
-          image: "arigaio/atlas:1.4.2-distroless@sha256:aa383b5e7bc6f0bbdae936aa80bdeb45de12e6cb9645901de05a867ae0ca2900"
+          image: "arigaio/atlas:1.4.9-distroless@sha256:527cb2f8fe4d8080b72cc84ddb0f56c5ec67bbb4c0832dbc82df9144a96ada39"
           imagePullPolicy: IfNotPresent
           args:
             - schema

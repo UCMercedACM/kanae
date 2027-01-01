@@ -33,7 +33,7 @@ spec:
         app.kubernetes.io/part-of: kanae
         app.kubernetes.io/managed-by: Helm
       annotations:
-        checksum/migrations: 303cac19de92de882c17eedcdaa1508fc56909deb562ce0b913601395cfc10bb
+        checksum/migrations: 822980d67c975fd699a303f25173479bdc3cf26fdd4ebe0173df04446b3fff0d
     spec:
       restartPolicy: Never
       automountServiceAccountToken: false
@@ -45,7 +45,7 @@ spec:
           type: container_t
       containers:
         - name: borgmatic
-          image: "ghcr.io/borgmatic-collective/borgmatic:2.2.1@sha256:bb71add79eec5e9b0c7e69311b78429ff308d647da75372b70a9c1f3180845ce"
+          image: "ghcr.io/borgmatic-collective/borgmatic:2.2.3@sha256:706e759901ffe740e374ebc5d5cc9fcb6629e63b56cc845ad88097c45e00ee1e"
           imagePullPolicy: IfNotPresent
           command: ["borgmatic"]
           args:

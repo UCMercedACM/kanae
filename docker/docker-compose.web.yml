@@ -7,7 +7,7 @@ include:
 services:
   chapter-website:
     container_name: chapter_website
-    image: ghcr.io/ucmercedacm/chapter-website:edge@sha256:ade8096fd6604ef8645317987134a6a7a645af995bf254a757dc9aa5a06a6e85
+    image: ghcr.io/ucmercedacm/chapter-website:edge@sha256:e2b2f062f69a26c8d4e5c12f33432aa2723041d2e61b9031a8127fae13be0cf9
     ports:
       - 5173:8080
     depends_on:
