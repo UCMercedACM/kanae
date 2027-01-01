@@ -80,7 +80,7 @@ services:
 
   valkey:
     container_name: kanae_valkey
-    image: valkey/valkey:9-alpine@sha256:3ad5a213cb1bc2fd4a113c89b6248a88655a6bf1dda69519d04e03cd3e3d2742
+    image: valkey/valkey:9-alpine@sha256:63acba13b60aa26caba528dd1db935fc635607daf043cd49f76162187059784c
     command: >
       valkey-server --aclfile /run/secrets/users.acl --protected-mode no
       --maxmemory 256mb --maxmemory-policy volatile-ttl
@@ -97,7 +97,7 @@ services:
 
   migrate:
     container_name: kanae_migrate
-    image: arigaio/atlas:latest@sha256:42dbff58a72466b1f75694ae3b6034d2febd5338693aadb9a1fd7f0b24b2bf5a
+    image: arigaio/atlas:latest@sha256:c75cd3252b294c2cfb3956a545fc477f8ee50afa3574fa2ec8d9444a7be5490a
     command: >
       schema apply
       --auto-approve
